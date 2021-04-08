@@ -1,10 +1,5 @@
-This is an application built using GAE datastore, bootstrap CSS and facebook Javascript SDK.
+# Proposal
 
-The app lets you post a status on timeline or send a status as message to a friend.
+Project 1 Proposal:
 
-
-# Mock UI
-1. Login Page as Twitter/Facebook
-2. Presenting Page 
-    *A tab to update a new Status on the timeline.
-    *A tab to send the status a friend of yours.
+Our application will use the dominant colors for a specific user photo that is returned from the Google vision API. We will then use that data to populate a set of images with these dominant colors in order to display a repeated theme in the images available in the user's profile.
